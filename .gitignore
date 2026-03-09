@@ -1,0 +1,24 @@
+# Ignore docs directory
+docs/
+
+# Ignore .claude directory (except skills)
+.claude/*
+!.claude/skills/
+
+# Ignore cloned phantom-frida repository
+phantom-frida/
+
+# Ignore build outputs
+output/
+build/
+*.so
+*.gz
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Ignore system files
+.DS_Store
+Thumbs.db
